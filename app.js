@@ -2033,12 +2033,12 @@
 
   // ------------------------ home ------------------------
   function heroMediaHtml() {
-    var base = '/assets/generated/pepticore-hero-final-user/';
+    var base = '/assets/generated/care-peptides-hero/';
     return ''
       + '<picture class="hero-bg-media" aria-hidden="true">'
-      +   '<source media="(max-width: 760px)" srcset="' + base + 'pepticore-hero-user-desktop-960.webp" />'
-      +   '<img src="' + base + 'pepticore-hero-user-desktop-1920.webp"'
-      +     ' srcset="' + base + 'pepticore-hero-user-desktop-1920.webp 1x, ' + base + 'pepticore-hero-user-desktop-2880.webp 2x"'
+      +   '<source media="(max-width: 760px)" srcset="' + base + 'care-peptides-hero-desktop-960.webp" />'
+      +   '<img src="' + base + 'care-peptides-hero-desktop-1920.webp"'
+      +     ' srcset="' + base + 'care-peptides-hero-desktop-1920.webp 1x, ' + base + 'care-peptides-hero-desktop-2880.webp 2x"'
       +     ' alt="" width="1920" height="1081" fetchpriority="high" decoding="async" />'
       + '</picture>';
   }
