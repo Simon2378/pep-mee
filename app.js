@@ -539,7 +539,7 @@
     var fab = document.getElementById('fab');
     if (fab) fab.href = wa('Hello Care Peptides, I would like a catalog overview.');
     var houseWa = document.getElementById('houseWa');
-    if (houseWa) houseWa.href = wa('Hello AOSAI, I would like to ask about Care Peptides products.');
+    if (houseWa) houseWa.href = wa('Hello Care Peptides, I would like to ask about your products.');
     renderCart();
   }
   function trackingIds() {
@@ -1766,7 +1766,7 @@
   var closeHouse2Btn = document.getElementById('closeHouse2');
   var houseScrollEl = document.getElementById('houseScroll');
   var houseWa = document.getElementById('houseWa');
-  if (houseWa) houseWa.href = wa('Hello AOSAI, I would like to ask about Care Peptides products.');
+  if (houseWa) houseWa.href = wa('Hello Care Peptides, I would like to ask about your products.');
 
   // probe each [data-img] element — load assets/<filename>, reveal on success, fallback on error
   var houseImagesLoaded = false;
@@ -2172,8 +2172,8 @@
       +     'exact SKU references, listed vial formats, visible starting prices, available COA access, and a structured inquiry path.'
       +   '</h2>'
       +   '<div class="standard-signature reveal">'
-      +     '<div class="standard-sig-name">AOSAI Biotechnology · Guangzhou</div>'
-      +     '<a class="standard-sig-link" href="/about">About Care Peptides and AOSAI <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7h8M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'
+      +     '<div class="standard-sig-name">Care Peptides · United Kingdom</div>'
+      +     '<a class="standard-sig-link" href="/about">About Care Peptides <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7h8M7 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>'
       +   '</div>'
       + '</div></section>'
 
